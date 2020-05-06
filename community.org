@@ -1,0 +1,18 @@
+* Kubernetes SIGS
+https://github.com/kubernetes/community/blob/master/sigs.yaml
+
+* Google Groups -> Mailing Lists
+https://groups.google.com/forum/#!forum/kubernetes-sig-architecture
+https://groups.google.com/forum/#!forum/kubernetes-sig-contribex
+https://groups.google.com/forum/#!forum/kubernetes-sig-testing
+* SLACK
+slack.k8s.io
+* Community Meeting
+** SIG-Testing update
+https://docs.google.com/presentation/d/1H-MLhKJJVsQG2eDCEv48M_WAzMc66dKaYMgfOSGQRJM/edit#slide=id.g338ac0a8b6_0_27
+* kubernetes-wg-k8s-infra
+https://groups.google.com/forum/#!forum/kubernetes-wg-k8s-infra
+** k/k8s.io
+https://github.com/kubernetes/k8s.io
+* Guidelines
+https://github.com/kubernetes/community/blob/master/contributors/guide/style-guide.md#dates-and-times

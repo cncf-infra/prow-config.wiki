@@ -1,0 +1,13 @@
+* k/test-infra prow
+- https://github.com/kubernetes/test-infra/tree/master/prow
+** Deploying Prow Manually
+https://github.com/kubernetes/test-infra/blob/master/prow/getting_started_deploy.md#manual-deployment
+* Daily Workflow
+- [ ] create bastion.apisnoop.io for the current box
+- [ ] ssh -A ii@bastion.apisnoop.io tmux new-window -e SSH_AUTH_SOCK=\$SSH_AUTH_SOCK -n SSH_AGENT
+- [ ] `ssh ii@bastion.apisnoop.io tmux at`
+- [ ] work on org files in the wiki and push every time you walk away
+* Spiffxp and his PR
+
+This creates infra in GCP using terraform and focuses on the boskos
+https://github.com/kubernetes/k8s.io/pull/830

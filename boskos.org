@@ -1,0 +1,5 @@
+* BOSKOS
+
+Creates warm projects, that will be cleaned and refreshed for use.
+
+https://groups.google.com/forum/#!topic/kubernetes-sig-testing/KfjlilCF9cA
