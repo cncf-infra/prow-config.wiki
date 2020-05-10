@@ -2,6 +2,9 @@
 - https://github.com/kubernetes/test-infra/tree/master/prow
 ** Deploying Prow Manually
 https://github.com/kubernetes/test-infra/blob/master/prow/getting_started_deploy.md#manual-deployment
+#+begin_src shell
+ pandoc -f markdown -t org -o ~/prow-config.wiki/deployment.org prow/getting_started_deploy.md
+#+end_src
 * Daily Workflow
 - [ ] create bastion.apisnoop.io for the current box
 - [ ] ssh -A ii@bastion.apisnoop.io tmux new-window -e SSH_AUTH_SOCK=\$SSH_AUTH_SOCK -n SSH_AGENT
